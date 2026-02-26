@@ -1,2 +1,2 @@
 print("Hello, World!")
-print("Welcome to Python Basics.")
+print ("teste de print")
